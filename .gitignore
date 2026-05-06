@@ -1,0 +1,31 @@
+# =============================================
+# VehicalSolution PHP Project - .gitignore
+# =============================================
+
+# --- Database Credentials (SENSITIVE - never push this) ---
+config.php
+
+# --- Uploaded user images (runtime data, not source code) ---
+uploaded_img/*
+shop_img/*
+
+# Keep the folders but ignore contents
+!uploaded_img/.gitkeep
+!shop_img/.gitkeep
+
+# --- IDE / Editor files ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Optional: exclude large project proposal files ---
+# Uncomment if you don't want them in the repo
+# Project  proposal.pdf
+# Project  proposal.pptx
+# Screenshot and Record/
