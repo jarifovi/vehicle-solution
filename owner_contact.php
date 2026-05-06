@@ -56,12 +56,12 @@ if(isset($_POST['send'])){
 <div class="container vs-section" style="padding-top:2rem">
   <div class="row g-5">
     <div class="col-lg-5 fade-in-up">
-      <div class="glass-card h-100" style="background:linear-gradient(135deg,rgba(0,212,255,0.1),rgba(0,153,204,0.05));border-color:rgba(0,212,255,0.2)">
+      <div class="glass-card h-100" style="background:linear-gradient(135deg,rgba(16,185,129,0.1),rgba(0,153,204,0.05));border-color:rgba(16,185,129,0.2)">
         <h4 style="margin-bottom:1.5rem">Contact Information</h4>
         <p style="color:var(--text-secondary);margin-bottom:2rem">Fill out the form and our team will get back to you within 24 hours.</p>
         
         <div style="display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.5rem">
-          <div style="width:40px;height:40px;border-radius:10px;background:rgba(0,212,255,0.1);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0"><i class="fas fa-phone"></i></div>
+          <div style="width:40px;height:40px;border-radius:10px;background:rgba(16,185,129,0.1);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0"><i class="fas fa-phone"></i></div>
           <div>
             <h6 style="margin:0 0 .25rem;color:var(--text-primary)">Phone</h6>
             <p style="margin:0;color:var(--text-muted);font-size:.9rem">+880 1234 567890</p>
@@ -69,7 +69,7 @@ if(isset($_POST['send'])){
         </div>
         
         <div style="display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.5rem">
-          <div style="width:40px;height:40px;border-radius:10px;background:rgba(0,212,255,0.1);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0"><i class="fas fa-envelope"></i></div>
+          <div style="width:40px;height:40px;border-radius:10px;background:rgba(16,185,129,0.1);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0"><i class="fas fa-envelope"></i></div>
           <div>
             <h6 style="margin:0 0 .25rem;color:var(--text-primary)">Email</h6>
             <p style="margin:0;color:var(--text-muted);font-size:.9rem">vehicalsolution@gmail.com</p>
@@ -77,7 +77,7 @@ if(isset($_POST['send'])){
         </div>
         
         <div style="display:flex;align-items:flex-start;gap:1rem">
-          <div style="width:40px;height:40px;border-radius:10px;background:rgba(0,212,255,0.1);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0"><i class="fas fa-map-marker-alt"></i></div>
+          <div style="width:40px;height:40px;border-radius:10px;background:rgba(16,185,129,0.1);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0"><i class="fas fa-map-marker-alt"></i></div>
           <div>
             <h6 style="margin:0 0 .25rem;color:var(--text-primary)">Location</h6>
             <p style="margin:0;color:var(--text-muted);font-size:.9rem">Dhaka, Bangladesh</p>

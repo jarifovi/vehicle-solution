@@ -57,7 +57,7 @@
       <div class="col-md-4 col-lg-3">
         <a href="owner_login.php" style="text-decoration:none">
           <div class="glass-card text-center" style="padding:2.5rem 1.5rem;cursor:pointer">
-            <div class="stat-icon" style="background:linear-gradient(135deg,#00d4ff,#0099cc);box-shadow:0 8px 20px rgba(0,212,255,.3);margin-bottom:1.25rem"><i class="fas fa-wrench"></i></div>
+            <div class="stat-icon" style="background:linear-gradient(135deg,#00d4ff,#0099cc);box-shadow:0 8px 20px rgba(16,185,129,.3);margin-bottom:1.25rem"><i class="fas fa-wrench"></i></div>
             <h5 style="margin-bottom:.5rem">Workshop</h5>
             <p style="font-size:.875rem">Manage your shop and reviews</p>
             <div class="btn-glass" style="margin-top:1.25rem;justify-content:center">Login <i class="fas fa-arrow-right"></i></div>

@@ -59,15 +59,15 @@ if(isset($_POST['send'])){
 <div class="container vs-section" style="padding-top:2rem">
   <div class="row g-5">
     <div class="col-lg-5 fade-in-up">
-      <div class="glass-card h-100" style="background:linear-gradient(135deg,rgba(108,99,255,0.1),rgba(0,212,255,0.05))">
+      <div class="glass-card h-100" style="background:linear-gradient(135deg,rgba(14,165,233,0.1),rgba(16,185,129,0.05))">
         <h4 style="margin-bottom:1.5rem">Contact Information</h4>
         <p style="color:var(--text-secondary);margin-bottom:2rem">Fill out the form and our team will get back to you within 24 hours.</p>
         
         <div style="display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.5rem">
-          <div style="width:40px;height:40px;border-radius:10px;background:rgba(108,99,255,0.1);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0"><i class="fas fa-phone"></i></div>
+          <div style="width:40px;height:40px;border-radius:10px;background:rgba(14,165,233,0.1);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0"><i class="fas fa-phone"></i></div>
           <div>
             <h6 style="margin:0 0 .25rem;color:var(--text-primary)">Phone</h6>
-            <p style="margin:0;color:var(--text-muted);font-size:.9rem">+880 1234 567890</p>
+            <p style="margin:0;color:var(--text-muted);font-size:.9rem">+8801860275244</p>
           </div>
         </div>
         
@@ -75,12 +75,12 @@ if(isset($_POST['send'])){
           <div style="width:40px;height:40px;border-radius:10px;background:rgba(16,185,129,0.1);color:var(--success);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0"><i class="fas fa-envelope"></i></div>
           <div>
             <h6 style="margin:0 0 .25rem;color:var(--text-primary)">Email</h6>
-            <p style="margin:0;color:var(--text-muted);font-size:.9rem">vehicalsolution@gmail.com</p>
+            <p style="margin:0;color:var(--text-muted);font-size:.9rem">jarifovi7@gmail.com</p>
           </div>
         </div>
         
         <div style="display:flex;align-items:flex-start;gap:1rem">
-          <div style="width:40px;height:40px;border-radius:10px;background:rgba(0,212,255,0.1);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0"><i class="fas fa-map-marker-alt"></i></div>
+          <div style="width:40px;height:40px;border-radius:10px;background:rgba(16,185,129,0.1);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0"><i class="fas fa-map-marker-alt"></i></div>
           <div>
             <h6 style="margin:0 0 .25rem;color:var(--text-primary)">Location</h6>
             <p style="margin:0;color:var(--text-muted);font-size:.9rem">Dhaka, Bangladesh</p>

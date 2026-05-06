@@ -42,7 +42,7 @@ if(isset($_POST['signup'])){
 <body>
 <div class="auth-page" style="padding: 4rem 2rem;">
   <div class="auth-card fade-in-up visible" style="max-width: 800px;">
-    <div class="auth-icon" style="background:linear-gradient(135deg,#00d4ff,#0099cc);box-shadow:0 12px 30px rgba(0,212,255,.35)">
+    <div class="auth-icon" style="background:linear-gradient(135deg,#00d4ff,#0099cc);box-shadow:0 12px 30px rgba(16,185,129,.35)">
       <i class="fas fa-store"></i>
     </div>
     <h2 class="auth-title">Workshop Registration</h2>

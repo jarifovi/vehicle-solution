@@ -43,7 +43,7 @@ $owner=mysqli_fetch_assoc(mysqli_query($conn,"SELECT * FROM owner WHERE ownerNID
   <div class="row g-4">
     <div class="col-lg-4 fade-in-up">
       <div class="glass-card text-center mb-4">
-        <div class="profile-avatar-placeholder mb-3" style="background:linear-gradient(135deg,var(--accent),#0099cc);border-color:var(--accent);box-shadow:0 0 30px rgba(0,212,255,.3)"><i class="fas fa-store"></i></div>
+        <div class="profile-avatar-placeholder mb-3" style="background:linear-gradient(135deg,var(--accent),#0099cc);border-color:var(--accent);box-shadow:0 0 30px rgba(16,185,129,.3)"><i class="fas fa-store"></i></div>
         <h4><?= htmlspecialchars($owner['shopname']) ?></h4>
         <p style="color:var(--text-muted);font-size:.9rem;margin-bottom:1rem"><?= htmlspecialchars($owner['ownername']) ?></p>
         <span class="badge-vs <?= $owner['status']=='active'?'badge-active':'badge-pending' ?> mb-3"><?= ucfirst($owner['status']??'pending') ?></span>

@@ -69,7 +69,7 @@ $custCount=mysqli_fetch_array(mysqli_query($conn,"SELECT COUNT(*) FROM customer"
     </div>
     <div class="col-md-4 fade-in-up" style="transition-delay:.1s">
       <div class="stat-card">
-        <div class="stat-icon" style="background:linear-gradient(135deg,#00d4ff,#0099cc);box-shadow:0 8px 20px rgba(0,212,255,.3)"><i class="fas fa-users"></i></div>
+        <div class="stat-icon" style="background:linear-gradient(135deg,#00d4ff,#0099cc);box-shadow:0 8px 20px rgba(16,185,129,.3)"><i class="fas fa-users"></i></div>
         <div class="stat-number" style="background:linear-gradient(135deg,var(--accent),#0099cc);-webkit-background-clip:text;background-clip:text;"><?= $custCount ?></div>
         <p style="margin-top:.5rem;color:var(--text-secondary);font-weight:500">Total Customers</p>
         <a href="view_customer.php" style="font-size:.8rem;color:var(--accent);display:inline-flex;align-items:center;gap:.3rem;margin-top:.75rem">View all <i class="fas fa-arrow-right" style="font-size:.7rem"></i></a>
@@ -101,7 +101,7 @@ $custCount=mysqli_fetch_array(mysqli_query($conn,"SELECT COUNT(*) FROM customer"
     <div class="col-md-6 col-lg-3 fade-in-up" style="transition-delay:.05s">
       <a href="view_customer.php" style="text-decoration:none">
         <div class="glass-card" style="display:flex;align-items:center;gap:1rem;padding:1.25rem">
-          <div class="stat-icon" style="width:46px;height:46px;font-size:1.1rem;margin:0;flex-shrink:0;background:linear-gradient(135deg,#00d4ff,#0099cc);box-shadow:0 4px 12px rgba(0,212,255,.3)"><i class="fas fa-users"></i></div>
+          <div class="stat-icon" style="width:46px;height:46px;font-size:1.1rem;margin:0;flex-shrink:0;background:linear-gradient(135deg,#00d4ff,#0099cc);box-shadow:0 4px 12px rgba(16,185,129,.3)"><i class="fas fa-users"></i></div>
           <div><h6 style="margin:0;font-size:.9rem">Manage Customers</h6><p style="margin:0;font-size:.8rem">View & update status</p></div>
         </div>
       </a>

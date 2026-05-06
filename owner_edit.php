@@ -89,7 +89,7 @@ $owner=mysqli_fetch_assoc(mysqli_query($conn,"SELECT * FROM owner WHERE ownerNID
             
             <div class="col-12 form-group-vs">
               <label class="form-label-vs"><i class="fas fa-toggle-on" style="color:var(--success);margin-right:.4rem"></i>Update Status</label>
-              <select name="status" class="form-control-vs" required style="border-color:var(--primary);background:rgba(108,99,255,0.05)">
+              <select name="status" class="form-control-vs" required style="border-color:var(--primary);background:rgba(14,165,233,0.05)">
                 <option value="pending" <?= $owner['status']=='pending'?'selected':'' ?>>Pending</option>
                 <option value="active" <?= $owner['status']=='active'?'selected':'' ?>>Active</option>
                 <option value="inactive" <?= $owner['status']=='inactive'?'selected':'' ?>>Inactive</option>

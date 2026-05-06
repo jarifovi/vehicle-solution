@@ -70,7 +70,7 @@
       </div>
       <div class="col-md-4 fade-in-up" style="transition-delay:.1s">
         <div class="stat-card">
-          <div class="stat-icon" style="background:linear-gradient(135deg,#00d4ff,#0099cc);box-shadow:0 8px 20px rgba(0,212,255,0.3)"><i class="fas fa-users"></i></div>
+          <div class="stat-icon" style="background:linear-gradient(135deg,#00d4ff,#0099cc);box-shadow:0 8px 20px rgba(16,185,129,0.3)"><i class="fas fa-users"></i></div>
           <div class="stat-number" style="background:linear-gradient(135deg,var(--accent),#0099cc);-webkit-background-clip:text;background-clip:text;">
             <?php $r=mysqli_fetch_array(mysqli_query($conn,"SELECT COUNT(*) FROM customer")); echo $r[0]; ?>
           </div>
@@ -134,7 +134,7 @@
 <!-- CTA -->
 <section class="vs-section" style="padding-top:2rem">
   <div class="container fade-in-up">
-    <div class="glass-card text-center" style="padding:4rem 2rem;background:linear-gradient(135deg,rgba(108,99,255,0.1),rgba(0,212,255,0.05))">
+    <div class="glass-card text-center" style="padding:4rem 2rem;background:linear-gradient(135deg,rgba(14,165,233,0.1),rgba(16,185,129,0.05))">
       <h2 style="font-size:2.5rem;margin-bottom:1rem">Ready to Get Started?</h2>
       <p style="margin-bottom:2rem;font-size:1.05rem">Join hundreds of customers finding trusted workshops every day.</p>
       <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">

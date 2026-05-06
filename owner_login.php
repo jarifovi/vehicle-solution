@@ -27,7 +27,7 @@ if(isset($_POST['login'])){
 <body>
 <div class="auth-page">
   <div class="auth-card fade-in-up visible">
-    <div class="auth-icon" style="background:linear-gradient(135deg,#00d4ff,#0099cc);box-shadow:0 12px 30px rgba(0,212,255,.35)">
+    <div class="auth-icon" style="background:linear-gradient(135deg,#00d4ff,#0099cc);box-shadow:0 12px 30px rgba(16,185,129,.35)">
       <i class="fas fa-wrench"></i>
     </div>
     <h2 class="auth-title">Workshop Login</h2>

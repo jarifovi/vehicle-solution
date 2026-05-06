@@ -59,7 +59,7 @@ if(strlen($_SESSION['customeremail'])==0){ header("Location: index.php"); exit()
           </div>
         </div>
         <div class="col-sm-6">
-          <div class="glass-card" style="padding:1.5rem;border-color:rgba(0,212,255,.3)">
+          <div class="glass-card" style="padding:1.5rem;border-color:rgba(16,185,129,.3)">
             <i class="fas fa-eye" style="font-size:2rem;color:var(--accent);margin-bottom:1rem"></i>
             <h5 style="margin-bottom:.5rem">Our Vision</h5>
             <p style="font-size:.875rem;color:var(--text-muted);margin:0">To be the #1 trusted digital hub for the automotive service industry.</p>

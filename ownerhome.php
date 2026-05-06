@@ -86,7 +86,7 @@ $imgCount=mysqli_fetch_array(mysqli_query($conn,"SELECT COUNT(*) FROM shopimage 
       <div class="row g-3 h-100">
         <div class="col-12">
           <div class="stat-card fade-in-up" style="transition-delay:.1s">
-            <div class="stat-icon" style="background:linear-gradient(135deg,var(--accent),#0099cc);box-shadow:0 8px 20px rgba(0,212,255,.3)"><i class="fas fa-images"></i></div>
+            <div class="stat-icon" style="background:linear-gradient(135deg,var(--accent),#0099cc);box-shadow:0 8px 20px rgba(16,185,129,.3)"><i class="fas fa-images"></i></div>
             <div class="stat-number" style="background:linear-gradient(135deg,var(--accent),#0099cc);-webkit-background-clip:text;background-clip:text;"><?= $imgCount ?></div>
             <p style="color:var(--text-secondary);margin-top:.5rem;font-weight:500">Shop Photos</p>
             <a href="ownerprofile.php" style="font-size:.8rem;color:var(--accent);display:inline-flex;align-items:center;gap:.3rem;margin-top:.75rem">Upload more <i class="fas fa-arrow-right" style="font-size:.7rem"></i></a>
