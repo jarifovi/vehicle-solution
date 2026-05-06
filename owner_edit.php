@@ -1,197 +1,139 @@
 <?php
 session_start();
 include 'config.php';
-if(isset($_GET['ownerNID'])) {
-  $_SESSION['ownerNID'] = $_GET['ownerNID'];
+if(!isset($_GET['ownerNID']) && !isset($_SESSION['ownerNID'])){ header("Location: view_owner.php"); exit(); }
+if(isset($_GET['ownerNID'])) $_SESSION['ownerNID'] = $_GET['ownerNID'];
+$id = $_SESSION['ownerNID'];
+$owner=mysqli_fetch_assoc(mysqli_query($conn,"SELECT * FROM owner WHERE ownerNID='$id'"));
 ?>
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <title>Shop Managment</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-        <!-- Favicon -->
-        <link href="img/favicon.ico" rel="icon">
-
-        <!-- Google Font -->
-        <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"> 
-        
-        <!-- CSS Libraries -->
-        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
-        <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
-        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-        <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
-        <link href="lib/animate/animate.min.css" rel="stylesheet">
-        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.1/css/all.min.css" integrity="sha256-2XFplPlrFClt0bIdPgpz8H7ojnk10H69xRqd9+uTShA=" crossorigin="anonymous" referrerpolicy="no-referrer" />
-        <!-- Extra libraries -->
-     <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
-	<script src="//cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-	<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.1.4/dist/sweetalert2.all.min.js"></script>
-	<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-          <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-          <style>
-  .table-container {
-        max-width: 500px;
-        margin: 0 auto;
-        border: 1px solid #ccc;
-        padding: 20px;
-      }
-      
-      table {
-        width: 100%;
-        border-collapse: collapse;
-        margin-bottom: 20px;
-      }
-      
-      td {
-        padding: 10px;
-        border: 1px solid #ccc;
-      }
-      
-      input[type="text"] {
-        width: 100%;
-        padding: 5px;
-        box-sizing: border-box;
-        border: none;
-        
-      }
-      
-      @media (min-width: 576px) {
-        .modal-dialog {
-          max-width: 900px;
-        }
-      }
-      p{
-        color: rgb(73, 23, 23);
-        font-weight: 400px;
-        font-size: 30px;
-      }
-      
-</style>
-
-        </head>
-
+<head>
+  <meta charset="utf-8">
+  <title>Edit Workshop — Vehicle Solution</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="Css/css/modern.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
 <body>
-    <nav class="navbar navbar-light sticky-top">
-        <a target="_top" ><img src="https://blog.flamingtext.com/blog/2023/03/29/flamingtext_com_1680071094_1057183928.png" border="0" alt="Logo Design by FlamingText.com" ></a>
-      </nav>
-      <?php 
-    $id = $_SESSION['ownerNID'];
- $query=mysqli_query($conn,"select * from owner where ownerNID='$id'");
- while($result=mysqli_fetch_array($query))
-{
-    ?>
-<div >
-    <div class="container" >
-      <div >
-        <div >
-          <h2 class="text-center mb-5" ><?php echo $result['shopname'];?>'s Information</h2>
-        </div>
-        <div >
-            <form method="post">
-                <div class="row">
-                  <!-- Information section -->
-                  <div>
-                    <p>Shop Information</p>
-                    <table>
-                      <tr>
-                        <td>Shop name</td>
-                        <td><input type="text" value="<?php echo $result['shopname'];?>" readonly></td>
-                      </tr>
-                      <tr>
-                        <td>Shop Address </td>
-                        <td><input type="text"  value="<?php echo $result['shopaddress'];?>" readonly></td>
-                      </tr>
-                      <tr>
-                        <td>Trade Licence</td>
-                        <td><input type="text" value="<?php echo $result['tradelicence'];?>" readonly></td>
-                      </tr>
-                      <tr>
-                        <td>Workshop Type(Car/Bike/Bus/Truck)</td>
-                        <td><input type="text" value="<?php echo $result['workshoptype'];?>" readonly></td>
-                      </tr>
-                      <tr>
-                        <td>Workshop Number</td>
-                        <td><input type="text"  value="<?php echo $result['workshopnumber'];?>" readonly></td>
-                      </tr>
-                      <tr>
-                        <td>Workshop Service</td>
-                        <td><input type="text"  value="<?php echo $result['workshopservice'];?>" readonly></td>
-                      </tr>
-                      <tr>
-                        <td>Owner Name</td>
-                        <td><input type="text"  value="<?php echo $result['ownername'];?>" readonly></td>
-                      </tr>
-                      <tr>
-                        <td>Owner NID</td>
-                        <td><input type="text"  value="<?php echo $result['ownerNID'];?>" readonly></td>
-                      </tr>
-                      <tr>
-                        <td>Shop Status</td>
-                        <td><input type="text" name="status" value="<?php echo $result['status'];?>"></td>
-                      </tr>
-                    </table>
-                  </div>
-                </div>
-                <div>
-                <button type="submit" name="update" value="Update" class="btn btn-primary btn-lg m-2">Update</button>
-           </form>
-              <?php } ?> 
-              </div>
-        </div>
+<div id="scroll-progress"></div>
+
+<nav class="vs-navbar" id="navbar">
+  <a href="adminhome.php" class="vs-brand"><i class="fas fa-car-side"></i> Vehicle Solution</a>
+  <ul class="vs-nav-links" id="navLinks">
+    <li><a href="adminhome.php">Dashboard</a></li>
+    <li><a href="view_owner.php" class="active">Workshops</a></li>
+    <li><a href="view_customer.php">Customers</a></li>
+    <li><a href="adminprofile.php">Profile</a></li>
+    <li><a href="Homepage2.php" style="color:var(--danger)"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+  </ul>
+  <button class="vs-mobile-toggle" id="mobileToggle"><i class="fas fa-bars"></i></button>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem">
+      <div>
+        <div class="section-label">Admin Panel</div>
+        <h1>Edit <span style="background:linear-gradient(135deg,var(--primary),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Workshop</span></h1>
       </div>
+      <a href="view_owner.php" class="btn-glass"><i class="fas fa-arrow-left"></i> Back to Workshops</a>
+    </div>
+  </div>
 </div>
-  <?php
- if (isset($_POST['update'])) {
-    $status = mysqli_real_escape_string($conn, $_POST['status']);
-    $id = $_SESSION['ownerNID'];
-    $sql= mysqli_query($conn, "UPDATE owner SET status='$status' WHERE ownerNID='$id'");
-    if ($sql) {
-      $success_message = "Status update successfully";
-      echo '<script>
-              Swal.fire({
-                position: "center",
-                icon: "success",
-                title: "' . $success_message . '",
-                showConfirmButton: false,
-                timer: 3000
-              }).then(() => {
-                window.location.href = "view_owner.php";
-              });
-            </script>';
-    }
-    
-     else{
-        $error_message = "Update unsuccessful";
-        echo '<script>
-              Swal.fire({
-                position: "center",
-                icon: "error",
-                title: "' . $error_message . '",
-                showConfirmButton: false,
-                timer: 3000
-              });
-            </script>';
-     }
 
-}
-?>             
-    </div>
-    </div>
-    <div class="p-4 d-flex justify-content-center">
-                <button type="button" onclick="window.location.href='view_owner.php';" class="btn2 btn-danger btn-lg">Go Back</button>
+<div class="container vs-section" style="padding-top:1rem">
+  <div class="row justify-content-center fade-in-up">
+    <div class="col-lg-8">
+      <div class="glass-card">
+        <h4 style="margin-bottom:1.5rem"><i class="fas fa-store" style="color:var(--accent);margin-right:.5rem"></i> <?= htmlspecialchars($owner['shopname']) ?> Info</h4>
+        
+        <form method="post">
+          <div class="row g-3">
+            <div class="col-md-6 form-group-vs">
+              <label class="form-label-vs">Shop Name</label>
+              <input type="text" class="form-control-vs" value="<?= htmlspecialchars($owner['shopname']) ?>" readonly>
             </div>
-</main>
+            <div class="col-md-6 form-group-vs">
+              <label class="form-label-vs">Owner Name</label>
+              <input type="text" class="form-control-vs" value="<?= htmlspecialchars($owner['ownername']) ?>" readonly>
+            </div>
+            <div class="col-md-6 form-group-vs">
+              <label class="form-label-vs">Owner NID</label>
+              <input type="text" class="form-control-vs" value="<?= htmlspecialchars($owner['ownerNID']) ?>" readonly>
+            </div>
+            <div class="col-md-6 form-group-vs">
+              <label class="form-label-vs">Trade Licence</label>
+              <input type="text" class="form-control-vs" value="<?= htmlspecialchars($owner['tradelicence']) ?>" readonly>
+            </div>
+            <div class="col-md-6 form-group-vs">
+              <label class="form-label-vs">Workshop Number</label>
+              <input type="text" class="form-control-vs" value="<?= htmlspecialchars($owner['workshopnumber']) ?>" readonly>
+            </div>
+            <div class="col-md-6 form-group-vs">
+              <label class="form-label-vs">Workshop Type</label>
+              <input type="text" class="form-control-vs" value="<?= htmlspecialchars($owner['workshoptype']) ?>" readonly>
+            </div>
+            <div class="col-12 form-group-vs">
+              <label class="form-label-vs">Address</label>
+              <input type="text" class="form-control-vs" value="<?= htmlspecialchars($owner['shopaddress']) ?>" readonly>
+            </div>
+            <div class="col-12 form-group-vs">
+              <label class="form-label-vs">Services</label>
+              <input type="text" class="form-control-vs" value="<?= htmlspecialchars($owner['workshopservice']) ?>" readonly>
+            </div>
+            
+            <hr class="glow-divider" style="margin:1.5rem 0">
+            
+            <div class="col-12 form-group-vs">
+              <label class="form-label-vs"><i class="fas fa-toggle-on" style="color:var(--success);margin-right:.4rem"></i>Update Status</label>
+              <select name="status" class="form-control-vs" required style="border-color:var(--primary);background:rgba(108,99,255,0.05)">
+                <option value="pending" <?= $owner['status']=='pending'?'selected':'' ?>>Pending</option>
+                <option value="active" <?= $owner['status']=='active'?'selected':'' ?>>Active</option>
+                <option value="inactive" <?= $owner['status']=='inactive'?'selected':'' ?>>Inactive</option>
+              </select>
+            </div>
+          </div>
+          
+          <div style="margin-top:2rem;display:flex;gap:1rem;justify-content:flex-end">
+            <button type="submit" name="update" class="btn-primary-vs"><i class="fas fa-save"></i> Save Changes</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
 </div>
 
+<footer class="vs-footer" style="margin-top:3rem">
+  <div class="container">
+    <hr class="footer-divider" style="margin-top:0">
+    <p class="footer-bottom">&copy; 2024 Vehicle Solution. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script>
+window.addEventListener('scroll',()=>{
+  document.getElementById('scroll-progress').style.width=((window.scrollY/(document.documentElement.scrollHeight-window.innerHeight))*100)+'%';
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>50);
+});
+document.getElementById('mobileToggle').addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('open'));
+const obs=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('visible')),{threshold:0.1});
+document.querySelectorAll('.fade-in-up').forEach(el=>obs.observe(el));
+</script>
+
+<?php
+if(isset($_POST['update'])){
+  $status = mysqli_real_escape_string($conn, $_POST['status']);
+  $sql = mysqli_query($conn, "UPDATE owner SET status='$status' WHERE ownerNID='$id'");
+  if($sql){
+    echo '<script>Swal.fire({icon: "success", title: "Status updated", showConfirmButton: false, timer: 2000}).then(()=>{window.location.href="view_owner.php";});</script>';
+  }else{
+    echo '<script>Swal.fire({icon: "error", title: "Update failed", showConfirmButton: false, timer: 2000});</script>';
+  }
+}
+?>
 </body>
 </html>
-<?php }?>

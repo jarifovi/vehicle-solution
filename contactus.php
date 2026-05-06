@@ -1,214 +1,185 @@
-
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <title>Contact</title>
-        <meta content="width=device-width, initial-scale=1.0" name="viewport">
-      
-        <!-- Favicon -->
-        <link href="img/favicon.ico" rel="icon">
-
-        <!-- Google Font -->
-        <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"> 
-        
-        <!-- CSS Libraries -->
-        <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
-        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-        <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
-        <link href="lib/animate/animate.min.css" rel="stylesheet">
-        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.1.4/dist/sweetalert2.all.min.js"></script>
-        <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-        <!-- Template Stylesheet -->
-        <link href="Css/css/style4.css" rel="stylesheet">
-    </head>
-
-    <body>
-        <!-- Top Bar Start -->
-        <div class="top-bar">
-            <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-lg-4 col-md-12">
-                        <div class="logo">
-                            <a target="_top"><img src="https://blog.flamingtext.com/blog/2023/03/29/flamingtext_com_1680069221_1057183927.png" border="0" alt="Logo Design by FlamingText.com"></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Top Bar End -->
-
-        <!-- Nav Bar Start -->
-        <div class="nav-bar">
-            <div class="container">
-                <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
-                    <a class="navbar-brand text-dark">MENU</a>
-                    <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-                        <span> <i class="fas fa-bars fa-2x navbar-icon text-dark"></i></span>
-                    </button>
-                    <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
-                        <div class="navbar-nav mr-auto">
-                            <a href="Homepage2.php" class="nav-item nav-link">Home</a>
-                            <a href="aboutus.php" class="nav-item nav-link">About</a>
-                            
-                            <div class="nav-item dropdown">
-                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Login</a>
-                                <div class="dropdown-menu">
-                                    <a href="adminlogin.php" class="dropdown-item">Admin</a>
-                                    <a href="owner_login.php" class="dropdown-item">Wrokshop</a>
-                                    <a href="customer_login.php" class="dropdown-item">Customer</a>
-                                </div>
-                            </div>
-                            <a href="contactus.php" class="nav-item nav-link ">Contact</a>
-                        </div>
-                       
-                    </div>
-                </nav>
-            </div>
-        </div>
-        <!-- Nav Bar End -->
-    
-        <!-- Contact Start -->
-        <div class="contact">
-            <div class="container">
-                <div class="section-header text-center">
-                    <p>Get In Touch</p>
-                    <h2>Contact for any query</h2>
-                </div>
-                <div class="row">
-                    <div class="col-md-4">
-                        <div class="contact-info">
-                            <h2>Quick Contact Info</h2>
-                            <div class="contact-info-item">
-                                <div class="contact-info-icon">
-                                    <i class="far fa-envelope"></i>
-                                </div>
-                                <div class="contact-info-text">
-                                    <h3>Email Us</h3>
-                                    <p>vehicalsolution@gmail.com</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-7">
-                        <div class="contact-form">
-                            <div id="success"></div>
-                            <form  id="contactForm"  method="post" >
-                                <div class="control-group">
-                                    <input type="text" class="form-control" id="name" name="name" placeholder="Your Name" required />
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                                <div class="control-group">
-                                    <input type="email" class="form-control" id="email" name="email" placeholder="Your Email" required/>
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                                <div class="control-group">
-                                    <input type="text" class="form-control" id="subject" name="subject" placeholder="Subject" required />
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                                <div class="control-group">
-                                    <textarea class="form-control" id="message" placeholder="Message" name="message"  ></textarea>
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                                <div>
-                                    <button type="submit" value="Submit" class="btn btn-custom"  id="sendMessageButton">Send Message</button>
-                                </div>
-                            </form>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Contact End -->
-
-
-        <!-- Footer Start -->
-        <div class="footer">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-3 col-md-6">
-                        <div class="footer-contact">
-                            <h2>Get In Touch</h2>
-                            <p><i class="fa fa-envelope"></i>vehicalsolution@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6">
-                        <div class="footer-link">
-                            <h2>Links</h2>
-                            <a href="aboutus.php">About Us</a>
-                            <a href="contactus.php">Contact Us</a>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6">
-                        <div class="footer-link">
-                            <h2>Useful Links</h2>
-                            <a href="">Terms of use</a>
-                            <a href="">Privacy policy</a>
-                            <a href="">Cookies</a>
-                            <a href="">Help</a>
-                            <a href="">FQAs</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="container copyright">
-                <p>&copy; <a href="#">VehicalSolution</a>, All Right Reserved. Designed By <a>VehicalSolution</a></p>
-            </div>
-        </div>
-        <!-- Footer End -->
-        <!-- JavaScript Libraries -->
-        <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-        <script src="lib/easing/easing.min.js"></script>
-        <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-        <script src="lib/waypoints/waypoints.min.js"></script>
-        <script src="lib/counterup/counterup.min.js"></script>
-        
-        <!-- Contact Javascript File -->
-        <script src="mail/jqBootstrapValidation.min.js"></script>
-        <script src="mail/contact.js"></script>
-
-        <!-- Template Javascript -->
-        <script src="js/main.js"></script>
-
-        <?php
-        include 'config.php';
-if ($_SERVER['REQUEST_METHOD'] == 'POST') {
+<?php
+include 'config.php';
+if(isset($_POST['send'])){
     $name = mysqli_real_escape_string($conn, $_POST['name']);
     $email = mysqli_real_escape_string($conn, $_POST['email']);
-$subject = mysqli_real_escape_string($conn, $_POST['subject']);
-$message = mysqli_real_escape_string($conn, $_POST['message']);
-  $sql = "INSERT INTO contact(name,email,subject,message) VALUES ('$name','$email','$subject','$message')";
-  $result = mysqli_query($conn, $sql);
-  if ($result) {
-    $success_message = "Thanks for submitting";
-    echo '<script>
-            Swal.fire({
-              position: "center",
-              icon: "success",
-              title: "' . $success_message . '",
-              showConfirmButton: false,
-              timer: 1500
-            });
-          </script>';
-  } else {
-    // Display SweetAlert error message
-    $error_message = "Oops! There is a problem for submitting";
-    echo '<script>
-            Swal.fire({
-              position: "center",
-              icon: "error",
-              title: "' . $error_message . '",
-              showConfirmButton: false,
-              timer: 1500
-            });
-          </script>';
-  }
- 
+    $subject = mysqli_real_escape_string($conn, $_POST['subject']);
+    $message = mysqli_real_escape_string($conn, $_POST['message']);
+
+    $sql = "INSERT INTO contact(name, email, subject, message) VALUES ('$name', '$email', '$subject', '$message')";
+    $res = mysqli_query($conn, $sql);
+    if($res){
+        $success = "Message sent successfully! We will get back to you soon.";
+    }else{
+        $err = "Something went wrong. Please try again later.";
+    }
 }
 ?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact Us — Vehicle Solution</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="Css/css/modern.css" rel="stylesheet">
+</head>
+<body>
 
-    </body>
+<div id="scroll-progress"></div>
+
+<!-- NAVBAR -->
+<nav class="vs-navbar" id="navbar">
+  <a href="index.php" class="vs-brand"><i class="fas fa-car-side me-2"></i>Vehicle Solution</a>
+  <ul class="vs-nav-links" id="navLinks">
+    <li><a href="index.php">Home</a></li>
+    <li><a href="aboutus.php">About</a></li>
+    <li class="vs-dropdown">
+      <a href="#" style="display:flex;align-items:center;gap:.4rem;">Login <i class="fas fa-chevron-down" style="font-size:.7rem;"></i></a>
+      <div class="vs-dropdown-menu">
+        <a href="adminlogin.php"><i class="fas fa-shield-alt"></i> Admin</a>
+        <a href="owner_login.php"><i class="fas fa-wrench"></i> Workshop</a>
+        <a href="customer_login.php"><i class="fas fa-user"></i> Customer</a>
+      </div>
+    </li>
+    <li><a href="contactus.php" class="active">Contact</a></li>
+  </ul>
+  <button class="vs-mobile-toggle" id="mobileToggle"><i class="fas fa-bars"></i></button>
+</nav>
+
+<div class="page-header">
+  <div class="container text-center">
+    <div class="section-label" style="margin:0 auto 1rem">Get in Touch</div>
+    <h1>Contact <span style="background:linear-gradient(135deg,var(--primary),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Us</span></h1>
+    <p style="margin:0 auto;max-width:600px;font-size:1.05rem">Have a question or need support? Send us a message and our team will be happy to help.</p>
+  </div>
+</div>
+
+<div class="container vs-section" style="padding-top:2rem">
+  <div class="row g-5">
+    <div class="col-lg-5 fade-in-up">
+      <div class="glass-card h-100" style="background:linear-gradient(135deg,rgba(108,99,255,0.1),rgba(0,212,255,0.05))">
+        <h4 style="margin-bottom:1.5rem">Contact Information</h4>
+        <p style="color:var(--text-secondary);margin-bottom:2rem">Fill out the form and our team will get back to you within 24 hours.</p>
+        
+        <div style="display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.5rem">
+          <div style="width:40px;height:40px;border-radius:10px;background:rgba(108,99,255,0.1);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0"><i class="fas fa-phone"></i></div>
+          <div>
+            <h6 style="margin:0 0 .25rem;color:var(--text-primary)">Phone</h6>
+            <p style="margin:0;color:var(--text-muted);font-size:.9rem">+880 1234 567890</p>
+          </div>
+        </div>
+        
+        <div style="display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.5rem">
+          <div style="width:40px;height:40px;border-radius:10px;background:rgba(16,185,129,0.1);color:var(--success);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0"><i class="fas fa-envelope"></i></div>
+          <div>
+            <h6 style="margin:0 0 .25rem;color:var(--text-primary)">Email</h6>
+            <p style="margin:0;color:var(--text-muted);font-size:.9rem">vehicalsolution@gmail.com</p>
+          </div>
+        </div>
+        
+        <div style="display:flex;align-items:flex-start;gap:1rem">
+          <div style="width:40px;height:40px;border-radius:10px;background:rgba(0,212,255,0.1);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <h6 style="margin:0 0 .25rem;color:var(--text-primary)">Location</h6>
+            <p style="margin:0;color:var(--text-muted);font-size:.9rem">Dhaka, Bangladesh</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-lg-7 fade-in-up" style="transition-delay:.1s">
+      <div class="glass-card">
+        <h4 style="margin-bottom:1.5rem">Send Message</h4>
+        
+        <?php if(isset($err)): ?>
+        <div style="background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);border-radius:10px;padding:.875rem 1rem;margin-bottom:1.25rem;color:#ef4444;font-size:.875rem;display:flex;align-items:center;gap:.5rem">
+          <i class="fas fa-exclamation-circle"></i> <?= htmlspecialchars($err) ?>
+        </div>
+        <?php endif; ?>
+        <?php if(isset($success)): ?>
+        <div style="background:rgba(16,185,129,.1);border:1px solid rgba(16,185,129,.3);border-radius:10px;padding:.875rem 1rem;margin-bottom:1.25rem;color:var(--success);font-size:.875rem;display:flex;align-items:center;gap:.5rem">
+          <i class="fas fa-check-circle"></i> <?= htmlspecialchars($success) ?>
+        </div>
+        <?php endif; ?>
+
+        <form method="post">
+          <div class="row g-3">
+            <div class="col-md-6 form-group-vs">
+              <label class="form-label-vs">Your Name</label>
+              <input type="text" name="name" class="form-control-vs" placeholder="John Doe" required>
+            </div>
+            <div class="col-md-6 form-group-vs">
+              <label class="form-label-vs">Your Email</label>
+              <input type="email" name="email" class="form-control-vs" placeholder="john@example.com" required>
+            </div>
+            <div class="col-12 form-group-vs">
+              <label class="form-label-vs">Subject</label>
+              <input type="text" name="subject" class="form-control-vs" placeholder="How can we help you?" required>
+            </div>
+            <div class="col-12 form-group-vs">
+              <label class="form-label-vs">Message</label>
+              <textarea name="message" class="form-control-vs" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+          </div>
+          <div style="margin-top:1.5rem;text-align:right">
+            <button type="submit" name="send" class="btn-primary-vs"><i class="fas fa-paper-plane"></i> Send Message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="dev-footer" style="margin-top:4rem">
+  <div class="container">
+    <div class="dev-social-grid">
+      <a href="mailto:jarifovi7@gmail.com" class="dev-social-item">
+        <div class="dev-social-icon"><i class="fas fa-envelope"></i></div>
+        <span class="dev-social-text">jarifovi7@gmail.com</span>
+      </a>
+      <a href="tel:+8801860275244" class="dev-social-item">
+        <div class="dev-social-icon"><i class="fas fa-phone"></i></div>
+        <span class="dev-social-text">+8801860275244</span>
+      </a>
+      <a href="#" class="dev-social-item">
+        <div class="dev-social-icon"><i class="fab fa-linkedin-in"></i></div>
+        <span class="dev-social-text">jarifovi7</span>
+      </a>
+      <a href="#" class="dev-social-item">
+        <div class="dev-social-icon"><i class="fab fa-github"></i></div>
+        <span class="dev-social-text">jarifovi</span>
+      </a>
+      <a href="#" class="dev-social-item">
+        <div class="dev-social-icon"><i class="fab fa-facebook-f"></i></div>
+        <span class="dev-social-text">panda.jarifovi</span>
+      </a>
+      <a href="#" class="dev-social-item">
+        <div class="dev-social-icon"><i class="fab fa-instagram"></i></div>
+        <span class="dev-social-text">panda.jarifovi</span>
+      </a>
+      <a href="#" class="dev-social-item">
+        <div class="dev-social-icon"><i class="fab fa-twitter"></i></div>
+        <span class="dev-social-text">jarifovi7</span>
+      </a>
+    </div>
+    
+    <div class="dev-footer-bottom">
+      &copy; 2026 Md. Jariful Abedin Ovi. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script>
+window.addEventListener('scroll',()=>{
+  document.getElementById('scroll-progress').style.width=((window.scrollY/(document.documentElement.scrollHeight-window.innerHeight))*100)+'%';
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>50);
+});
+document.getElementById('mobileToggle').addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('open'));
+const obs=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('visible')),{threshold:0.1});
+document.querySelectorAll('.fade-in-up').forEach(el=>obs.observe(el));
+</script>
+</body>
 </html>

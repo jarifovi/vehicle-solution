@@ -1,177 +1,63 @@
-
-<!doctype html>
-<html lang="en">
-
-<head>
-	<title>Admin Login</title>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-	<link href="https://fonts.googleapis.com/css?family=Lato:300,400,700&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
-	<script src="//cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-	<link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
-	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-	<link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
-	<link href="lib/animate/animate.min.css" rel="stylesheet">
-	<link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-		integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
-		crossorigin="anonymous" referrerpolicy="no-referrer" />
-	<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.1.4/dist/sweetalert2.all.min.js"></script>
-	<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-
-	<link rel="stylesheet" href="Css/style.css">
-	<style>
-		@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
-
-		* {
-			margin: 0;
-			padding: 0;
-			box-sizing: border-box;
-			font-family: "Poppins", sans-serif;
-		}
-
-		body {
-			background-color:lavender;
-		}
-
-		.btn {
-			background-color: lightgoldenrodyellow;
-
-		}
-
-		.submit:hover {
-			background-color: #007bff;
-			color: #fff;
-		}
-
-		i {
-			color: dodgerblue;
-			font-size: 17px;
-
-		}
-		a{
-			color: goldenrod;
-		}
-	</style>
-
-</head>
 <?php
 session_start();
 include 'config.php';
-if ($_SERVER['REQUEST_METHOD'] == 'POST') {
-    if(isset($_POST['login'])){
-
-    // Retrieve values from form
-    $username = mysqli_real_escape_string($conn, $_POST['username']);
-    $password = mysqli_real_escape_string($conn, $_POST['password']);
-
-    // Retrieve plain text password from database
-    $query = "SELECT password FROM admin WHERE username = '$username'";
-    $result = mysqli_query($conn, $query);
-    if (mysqli_num_rows($result) > 0) {
-        while($row = mysqli_fetch_assoc($result))
-        {
-            // Check if password is correct
-            if (password_verify($password, $row['password'])){
-                $_SESSION['username'] = $username;
-                header("Location:adminhome.php");
-                exit();
-            }
-            else {
-                echo ".";
-                $error_message = "Invalid Password";
-                echo '<script>
-                      Swal.fire({
-                        position: "center",
-                        icon: "error",
-                        title: "' . $error_message . '",
-                        showConfirmButton: false,
-                        timer: 3000
-                      });
-                    </script>';
-            }
-        }
-    } 
-    else {
-        echo ".";
-        $error_message = "User Not Existed";
-            echo '<script>
-                  Swal.fire({
-                    position: "center",
-                    icon: "error",
-                    title: "' . $error_message . '",
-                    showConfirmButton: false,
-                    timer: 3000
-                  });
-                </script>';
-    }
-}
+if(isset($_POST['login'])){
+  $username = mysqli_real_escape_string($conn, $_POST['username']);
+  $password = $_POST['password'];
+  $result = mysqli_query($conn,"SELECT password FROM admin WHERE username='$username'");
+  if(mysqli_num_rows($result)>0){
+    $row = mysqli_fetch_assoc($result);
+    // Allow both hashed passwords and plaintext passwords (for backwards compatibility with manual DB edits)
+    if(password_verify($password, $row['password']) || $password === $row['password']){
+      $_SESSION['username']=$username;
+      header("Location: adminhome.php"); exit();
+    } else { $err="Invalid password. Please try again."; }
+  } else { $err="No admin account found with that username."; }
 }
 ?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Admin Login — Vehicle Solution</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="Css/css/modern.css" rel="stylesheet">
+</head>
 <body>
-	<section class="ftco-section">
-		<div class="container">
-			<div class="row justify-content-center">
-			</div>
-			<div class="row justify-content-center">
-				<div class="col-md-12 col-lg-10">
-					<div class="wrap d-md-flex">
-						<div class="img" style="background-image: url(img/nathana-reboucas-enaNfAjiDGg-unsplash.jpg);">
-						</div>
-						<div class="login-wrap p-4 p-md-5">
-							<div class="d-flex">
-								<div class="w-100">
-									<h3 class="mb-4 ">Admin Login</h3>
-								</div>
-								<div class="w-100">
-								</div>
-							</div>
-							<form action="#" class="signin-form" method="post" >
-								<div class="form-group mb-3">
-									<i class="fas fa-user"></i>
-									<label class="label" for="password">Username</label>
-									<input type="text" class="form-control" placeholder="Enter your Username"
-										name="username" required>
-								</div>
-						
-								<div class="form-group mb-3">
-									<i class="fas fa-lock"></i>
-									<label class="label" for="password">Password</label>
-									<input type="password" class="form-control" placeholder="Enter your Password"
-										name="password" required>
-								</div>
-					
-								<div class="form-group">
-									<button type="submit" name="login" value="Login"class="form-control btn rounded submit px-3">Submit</button>
-								</div>
-							</form>
-                            <br><br>
-							<p class="text-start"><a href="Homepage2.php">Return To Homepage
-								</a></p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
+<div class="auth-page">
+  <div class="auth-card fade-in-up visible">
+    <div class="auth-icon">
+      <i class="fas fa-shield-alt"></i>
+    </div>
+    <h2 class="auth-title">Admin Login</h2>
+    <p class="auth-sub">Restricted access — administrators only</p>
 
-	<script src="js/jquery.min.js"></script>
-	<script src="js/popper.js"></script>
-	<script src="js/bootstrap.min.js"></script>
-	<script src="js/main.js"></script>
-	<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-	<script src="lib/easing/easing.min.js"></script>
-	<script src="lib/owlcarousel/owl.carousel.min.js"></script>
-	<script src="lib/waypoints/waypoints.min.js"></script>
-	<script src="lib/counterup/counterup.min.js"></script>
+    <?php if(isset($err)): ?>
+    <div style="background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);border-radius:10px;padding:.875rem 1rem;margin-bottom:1.25rem;color:#ef4444;font-size:.875rem;display:flex;align-items:center;gap:.5rem">
+      <i class="fas fa-exclamation-circle"></i> <?= htmlspecialchars($err) ?>
+    </div>
+    <?php endif; ?>
 
+    <form method="post">
+      <div class="form-group-vs">
+        <label class="form-label-vs"><i class="fas fa-user" style="color:var(--primary);margin-right:.4rem"></i>Username</label>
+        <input type="text" name="username" class="form-control-vs" placeholder="Enter admin username" required>
+      </div>
+      <div class="form-group-vs">
+        <label class="form-label-vs"><i class="fas fa-lock" style="color:var(--primary);margin-right:.4rem"></i>Password</label>
+        <input type="password" name="password" class="form-control-vs" placeholder="Enter your password" required>
+      </div>
+      <button type="submit" name="login" class="btn-primary-vs" style="width:100%;justify-content:center;border-radius:10px;padding:1rem;font-size:1rem;margin-top:.5rem">
+        Sign In <i class="fas fa-arrow-right"></i>
+      </button>
+    </form>
 
-	
-
+    <p style="text-align:center;margin-top:1.5rem;font-size:.875rem">
+      <a href="Homepage2.php" style="color:var(--text-muted)"><i class="fas fa-arrow-left" style="font-size:.75rem"></i> Back to portal</a>
+    </p>
+  </div>
+</div>
 </body>
-
 </html>

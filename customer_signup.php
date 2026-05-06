@@ -1,226 +1,96 @@
-
-<!doctype html>
-<html lang="en">
-
-<head>
-	<title>Customer Signup</title>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-	<link href="https://fonts.googleapis.com/css?family=Lato:300,400,700&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
-	<script src="//cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-	<link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
-	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-	<link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
-	<link href="lib/animate/animate.min.css" rel="stylesheet">
-	<link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-		integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
-		crossorigin="anonymous" referrerpolicy="no-referrer" />
-	<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.1.4/dist/sweetalert2.all.min.js"></script>
-	<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-
-	<link rel="stylesheet" href="Css/style.css">
-	<style>
-		@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
-
-		* {
-			margin: 0;
-			padding: 0;
-			box-sizing: border-box;
-			font-family: "Poppins", sans-serif;
-		}
-
-		body {
-			background-color: lightgrey;
-		}
-
-		.btn {
-			background-color: lightgoldenrodyellow;
-
-		}
-
-		.submit:hover {
-			background-color: #007bff;
-			color: #fff;
-		}
-
-		i {
-			color: dodgerblue;
-			font-size: 17px;
-
-		}
-		a{
-			color: goldenrod;
-		}
-
-		
-	</style>
-
-</head>
-
-<body>
-	<section class="ftco-section">
-		<div class="container">
-			<div class="row justify-content-center">
-			</div>
-			<div class="row justify-content-center">
-				<div class="col-md-12 col-lg-10">
-					<div class="wrap d-md-flex">
-						<div class="img" style="background-image: url(Css/Images/home3.jpg);">
-						</div>
-						<div class="login-wrap p-4 p-md-5">
-							<div class="d-flex">
-								<div class="w-100">
-									<h3 class="mb-4 ">Signup</h3>
-								</div>
-								<div class="w-100">
-								</div>
-							</div>
-							<form action="#" class="signin-form" method="Post" enctype="multipart/form-data">
-								<div class="form-group mb-3">
-									<i class="fas fa-user"></i>
-									<label class="label" for="name">Name</label>
-									<input type="text" class="form-control" placeholder="Enter your Name"
-										name="customername" required>
-								</div>
-								<div class="form-group mb-3">
-									<i class="fa fa-credit-card"></i>
-									<label class="label" for="password">NID</label>
-									<input type="text" class="form-control" placeholder="Enter your NID"
-										name="customernid" required>
-								</div>
-								<div class="form-group mb-3">
-									<i class="fas fa-map-marker-alt"></i>
-									<label class="label" for="password">Address</label>
-									<input type="text" class="form-control" placeholder="Enter your Address"
-										name="customeraddress" required>
-								</div>
-								<div class="form-group mb-3">
-									<i class="fas fa-phone"></i>
-									<label class="label" for="password">Number</label>
-									<input type="text" class="form-control" placeholder="Enter your Number"
-										name="customernumber" required>
-								</div>
-								<div class="form-group mb-3">
-									<i class="fas fa-envelope"></i>
-									<label class="label" for="password">Email</label>
-									<input type="email" class="form-control" placeholder="Enter your Email"
-										name="customeremail" required>
-								</div>
-								<div class="form-group mb-3">
-									<i class="fas fa-lock"></i>
-									<label class="label" for="password">Password</label>
-									<input type="password" class="form-control" placeholder="Enter your Password"
-										name="password" required>
-								</div>
-								<div class="form-group mb-3">
-									<i class="fas fa-image"></i>
-									<label class="label" >Profile Image</label>
-									<input type="file" name="image" accept="image/jpg, image/jpeg, image/png">
-								</div>
-								<div class="form-group">
-									<button type="submit" value="Submit" class="form-control btn rounded submit px-3">Submit</button>
-								</div>
-							</form>
-							<p class="  text-center">Have Any Account! <a href="customer_login.php">Login</a></p>
-							<br><br>
-							<p class="text-start"><a href="Homepage2.php">Return To Homepage
-								</a></p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<script src="js/jquery.min.js"></script>
-	<script src="js/popper.js"></script>
-	<script src="js/bootstrap.min.js"></script>
-	<script src="js/main.js"></script>
-	<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-	<script src="lib/easing/easing.min.js"></script>
-	<script src="lib/owlcarousel/owl.carousel.min.js"></script>
-	<script src="lib/waypoints/waypoints.min.js"></script>
-	<script src="lib/counterup/counterup.min.js"></script>
-
-	<?php
+<?php
+session_start();
 include 'config.php';
-
-if($_SERVER['REQUEST_METHOD'] == 'POST'){
-
-   // process form data for post method
-   $name = mysqli_real_escape_string($conn, $_POST['customername']);
-   $nid = mysqli_real_escape_string($conn, $_POST['customernid']);
-   $address = mysqli_real_escape_string($conn, $_POST['customeraddress']);
-   $number = mysqli_real_escape_string($conn, $_POST['customernumber']);
-   $email = mysqli_real_escape_string($conn, $_POST['customeremail']);
-   $password = mysqli_real_escape_string($conn, $_POST['password']);
-   $hashed_password = password_hash($password, PASSWORD_DEFAULT);
-   $image = $_FILES['image']['name'];
-   $image_tmp_name = $_FILES['image']['tmp_name'];
-   $image_folder = 'uploaded_img/'.$image;
-   $select = mysqli_query($conn, "SELECT * FROM customer WHERE nid = '$nid'") or die('query failed');
-   if(mysqli_num_rows($select) > 0){
-	echo 'mysqli_num_rows($select) ';
-      $warning_message = "Customer with this NID already exists";
-      echo '<script>
-            Swal.fire({
-              position: "center",
-              icon: "warning",
-              title: "' .  $warning_message. '",
-              showConfirmButton: false,
-              timer: 3000
-            });
-          </script>';
-   }
-   elseif(mysqli_num_rows(mysqli_query($conn, "SELECT * FROM customer WHERE email='$email' "))>0){
-	$warning_message2 = "Customer with this Email already exists";
-      echo '<script>
-            Swal.fire({
-              position: "center",
-              icon: "warning",
-              title: "' .  $warning_message2. '",
-              showConfirmButton: false,
-              timer: 3000
-            });
-          </script>';
- }
-   else{
-         $insert = mysqli_query($conn, "INSERT INTO customer (name,nid,address,number, email, password, image) VALUES('$name', '$nid', '$address', '$number', '$email', '$hashed_password', '$image')") or die('query failed');
-         if($insert){
-            move_uploaded_file($image_tmp_name, $image_folder);
-            $success_message = "Customer registered successfully";
-            echo '<script>
-                  Swal.fire({
-                    position: "center",
-                    icon: "success",
-                    title: "' . $success_message . '",
-                    showConfirmButton: false,
-                    timer: 3000
-                  });
-                </script>';
-         }else{
-            $error_message = "Customer registration unsuccessful";
-            echo '<script>
-                  Swal.fire({
-                    position: "center",
-                    icon: "error",
-                    title: "' . $error_message . '",
-                    showConfirmButton: false,
-                    timer: 3000
-                  });
-                </script>';
-         }
-        
-      }
+if(isset($_POST['signup'])){
+    $name = mysqli_real_escape_string($conn, $_POST['name']);
+    $email = mysqli_real_escape_string($conn, $_POST['email']);
+    $number = mysqli_real_escape_string($conn, $_POST['number']);
+    $address = mysqli_real_escape_string($conn, $_POST['address']);
+    $password = mysqli_real_escape_string($conn, $_POST['password']);
+    
+    // Check if email exists
+    $check_query = "SELECT * FROM customer WHERE email='$email'";
+    $check_result = mysqli_query($conn, $check_query);
+    if(mysqli_num_rows($check_result) > 0){
+        $err = "Email address is already registered!";
+    } else {
+        $hashed_password = password_hash($password, PASSWORD_DEFAULT);
+        $query = "INSERT INTO customer(name, email, number, address, password) VALUES ('$name', '$email', '$number', '$address', '$hashed_password')";
+        $result = mysqli_query($conn, $query);
+        if($result){
+            $success = "Registration successful! You can now login.";
+        } else {
+            $err = "Registration failed. Please try again.";
+        }
+    }
 }
 ?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Customer Signup — Vehicle Solution</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="Css/css/modern.css" rel="stylesheet">
+</head>
+<body>
+<div class="auth-page">
+  <div class="auth-card fade-in-up visible" style="max-width: 600px;">
+    <div class="auth-icon" style="background:linear-gradient(135deg,#10b981,#059669);box-shadow:0 12px 30px rgba(16,185,129,.35)">
+      <i class="fas fa-user-plus"></i>
+    </div>
+    <h2 class="auth-title">Customer Registration</h2>
+    <p class="auth-sub">Create an account to find and review workshops</p>
 
+    <?php if(isset($err)): ?>
+    <div style="background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);border-radius:10px;padding:.875rem 1rem;margin-bottom:1.25rem;color:#ef4444;font-size:.875rem;display:flex;align-items:center;gap:.5rem">
+      <i class="fas fa-exclamation-circle"></i> <?= htmlspecialchars($err) ?>
+    </div>
+    <?php endif; ?>
+    <?php if(isset($success)): ?>
+    <div style="background:rgba(16,185,129,.1);border:1px solid rgba(16,185,129,.3);border-radius:10px;padding:.875rem 1rem;margin-bottom:1.25rem;color:var(--success);font-size:.875rem;display:flex;align-items:center;gap:.5rem">
+      <i class="fas fa-check-circle"></i> <?= htmlspecialchars($success) ?>
+    </div>
+    <?php endif; ?>
 
+    <form method="post">
+      <div class="row g-3">
+        <div class="col-md-6 form-group-vs">
+          <label class="form-label-vs">Full Name</label>
+          <input type="text" name="name" class="form-control-vs" placeholder="John Doe" required>
+        </div>
+        <div class="col-md-6 form-group-vs">
+          <label class="form-label-vs">Email Address</label>
+          <input type="email" name="email" class="form-control-vs" placeholder="your@email.com" required>
+        </div>
+        <div class="col-md-6 form-group-vs">
+          <label class="form-label-vs">Phone Number</label>
+          <input type="text" name="number" class="form-control-vs" placeholder="+8801XXXXXXXXX" pattern="^(\+8801|01)[3-9]\d{8}$" title="Valid Bangladeshi mobile number required" required>
+        </div>
+        <div class="col-md-6 form-group-vs">
+          <label class="form-label-vs">Password</label>
+          <input type="password" name="password" class="form-control-vs" placeholder="Create a strong password" required>
+        </div>
+        <div class="col-12 form-group-vs">
+          <label class="form-label-vs">Address</label>
+          <input type="text" name="address" class="form-control-vs" placeholder="Your full address" required>
+        </div>
+      </div>
+      
+      <button type="submit" name="signup" class="btn-success-vs" style="width:100%;justify-content:center;border-radius:10px;padding:1rem;font-size:1rem;margin-top:.5rem">
+        Create Account <i class="fas fa-arrow-right"></i>
+      </button>
+    </form>
+
+    <p style="text-align:center;margin-top:1.5rem;font-size:.9rem;color:var(--text-muted)">
+      Already have an account? <a href="customer_login.php" style="color:var(--success)">Sign in</a>
+    </p>
+    <p style="text-align:center;margin-top:.5rem;font-size:.875rem">
+      <a href="index.php" style="color:var(--text-muted)"><i class="fas fa-home" style="font-size:.75rem"></i> Back to Home</a>
+    </p>
+  </div>
+</div>
 </body>
-
 </html>
